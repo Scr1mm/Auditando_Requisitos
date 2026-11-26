@@ -174,7 +174,20 @@ No sistema, o indicador **`● REC`** em vermelho aparece no cabeçalho de **tod
 
 ---
 
-## Como executar
+## Como executar / Pelo VS Code
+
+Requisitos: JDK 17 ou superior e VS Code com o Extension Pack for Java.
+
+**Opção A: abrindo a pasta principal**
+1. No VS Code, vá em **Run and Debug**.
+2. Escolha **Executar App** e clique no play.
+
+**Opção B: abrindo só a pasta `demo`**
+1. Use **File → Open Folder** e selecione a pasta `demo`.
+2. Abra `src/main/java/com/example/App.java` e clique em **Run**.
+
+Login de teste: usuário `admin`, senha `admin`.
+###
 
 ### Requisitos
 
@@ -187,14 +200,6 @@ Para conferir a instalação:
 java -version
 javac -version
 ```
-
-### Pelo VS Code
-
-1. Abra a pasta **`demo`** no VS Code (*File > Open Folder*).
-2. Abra `src/main/java/com/example/App.java`.
-3. Clique em **Run**, acima do método `main`.
-
-> A pasta aberta precisa ser `demo`, porque o programa lê os arquivos da pasta `dados/`.
 
 ### Pelo terminal
 
